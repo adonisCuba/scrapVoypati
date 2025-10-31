@@ -381,6 +381,7 @@ export default function App() {
 
         {item.variants.map((variant) => (
           <View
+            key={variant.id}
             style={{
               marginTop: 5,
               width: "100%",
@@ -517,6 +518,7 @@ const styles = StyleSheet.create({
   },
   productName: {
     fontSize: 16,
+    fontWeight: "bold",
     color: "#333",
     flex: 1,
   },

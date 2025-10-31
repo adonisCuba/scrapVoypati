@@ -29,7 +29,8 @@
         "android.permission.VIBRATE",
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.WAKE_LOCK"
-      ]
+      ],
+      "package": "com.adonis.cuba.expopricemonitor"
     },
     "web": {
       "favicon": "./assets/favicon.png"
